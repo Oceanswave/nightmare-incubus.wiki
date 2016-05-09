@@ -18,4 +18,4 @@ When running a task in the queue:
 10. Return the browser to the pool.
 11. If __afterCrawlUrl is defined on the rule, execute it in a NodeJS sandbox.
 12. Execute afterCrawlUrl if defined on the crawl definition in a NodeJS sandbox, passing the task and result.
-13. Store the result with metadata. 
+13. Store the result with metadata. (time start/time end/more timing/crawl url/optionally page screenshot)
