@@ -2,7 +2,7 @@ When running a task in the queue:
 
 1. Execute beforeCrawlUrl if defined on the crawl definition in a NodeJS sandbox, passing the task.
   1. Function can mutate the task, changing the url if desired.
-2. Determine the rule to use based on the task.url
+2. Determine the rule to use from those defined on the crawl definition based on the task.url
 3. If __beforeCrawlUrl is defined on the rule, execute it in a NodeJS sandbox, passing the task.
   1. If falsy is returned, stop and process the next url in the queue.
   2. If a string is returned, this url is used for navigation.
