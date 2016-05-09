@@ -5,8 +5,7 @@ When running a task in the queue:
 3. If __beforeCrawlUrl is defined on the rule, execute it in node land. (ideally in a sandbox)
   1. If false is returned, stop and process the next url in the queue.
 4. Sets userAgent/headers on the browser based on those specified on the crawl definition.
-  1. If the rule defines a userAgent/headers use those
-  2. Otherwise, use the global userAgent/headers defined on the crawler.
+  1. If the rule defines userAgent/headers values use those instead.
 5. Instruct the browser to navigate to the url
 6. On finish loading, execute __beforeScrape if defined on the rule.
 7. execute all functions defined on the rule object and store the result.
