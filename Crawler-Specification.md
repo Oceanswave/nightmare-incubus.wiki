@@ -1,4 +1,4 @@
-When running a task in the queue.
+When running a task in the queue:
 
 1. Execute beforeCrawlUrl if defined on the crawl definition, passing the task. (sandbox)
 2. Determine the rule to use based on the task.url
